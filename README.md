@@ -29,13 +29,8 @@
 | [content-to-video](https://github.com/jiawen-w/content-to-video) | 图文转视频统一管线（合并文章、书单、教程三种模式） | — |
 | [universal-downloader](https://github.com/jiawen-w/universal-downloader) | 20+ 平台通用视频与字幕下载器（合并原 YouTube/B站 下载器） | — |
 | [clipfree-studio](https://github.com/jiawen-w/clipfree-studio) | 浏览器本地运行的免费剪辑辅助工作站（字幕、配音、GIF、封面） | [在线使用](https://jiawen-w.github.io/clipfree-studio/) |
-| [viral-clip-maker](https://github.com/jiawen-w/viral-clip-maker) | 英文科技访谈自动切片与 9:16 双语字幕成片 | — |
-| [book-video](https://github.com/jiawen-w/book-video) | AI 动画讲书与 Manim 概念讲解视频生成器 | — |
+| [ai-video-tools](https://github.com/jiawen-w/ai-video-tools) | 音视频自动化脚本合集（访谈切条、爆款混剪、自适应剪辑、Manim 讲书、视频转课程、电影混剪） | — |
 | [xueba-notes](https://github.com/jiawen-w/xueba-notes) | B站视频转图文教程与在线阅读笔记（含前后端） | [在线阅读](https://jiawen-w.github.io/xueba-notes/) |
-| [viral-mashup](https://github.com/jiawen-w/viral-mashup) | 参考视频拆镜头 + 视觉匹配 + 自动生成剪映草稿 | — |
-| [smart-clip](https://github.com/jiawen-w/smart-clip) | B站 / YouTube 自适应抽帧与 AI 选题剪辑 | — |
-| [video-to-course](https://github.com/jiawen-w/video-to-course) | 视频合集按知识点切片、出题并生成 Markdown 学习包 | — |
-| [movie-auto-edit](https://github.com/jiawen-w/movie-auto-edit) | 自动识别电影主角并按音乐节拍混剪 | — |
 
 ## 儿童互动学习
 
