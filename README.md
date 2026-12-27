@@ -39,7 +39,7 @@
 | [little-explorer-academy](https://github.com/jiawen-w/little-explorer-academy) | 小小探险岛：小学 1–6 年级闯关学习乐园（1487 知识点 + 5948 真题） | [在线体验](https://jiawen-w.github.io/little-explorer-academy/) |
 | [chengfa-lab](https://github.com/jiawen-w/chengfa-lab) | 6–8 岁互动数学游乐场（九九乘法、凑十积木、算盘与 Manim 动画） | [在线体验](https://jiawen-w.github.io/chengfa-lab/) |
 | [hanzi-workshop](https://github.com/jiawen-w/hanzi-workshop) | 积木识字工坊（2316 字、52 组思维导图、古诗与字形演变） | [在线体验](https://jiawen-w.github.io/hanzi-workshop/) |
-| [word-monster](https://github.com/jiawen-w/word-monster) | 单词怪兽乐园：间隔复习 + 怪兽孵化（FastAPI + SQLite） | — |
+| [word-monster](https://github.com/jiawen-w/word-monster) | 单词怪兽乐园：间隔复习 + 怪兽孵化（支持浏览器在线版） | [在线体验](https://jiawen-w.github.io/word-monster/) |
 
 ## 百科、效率工具与个人站点
 
