@@ -7,7 +7,7 @@
 | 项目 | 简介 | 在线 / 链接 |
 | :--- | :--- | :--- |
 | [ai-hot-radar](https://github.com/jiawen-w/ai-hot-radar) | 每日自动抓取海内外 AI 科技动态的静态看板 | [在线预览](https://jiawen-w.github.io/ai-hot-radar/) |
-| [ai-living-book](https://github.com/jiawen-w/ai-living-book) | 每晚从 29+ 中英文 AI/科技播客自动演进的中文认知书 | — |
+| [ai-living-book](https://github.com/jiawen-w/ai-living-book) | 每晚从 29+ 中英文 AI/科技播客自动演进的中文认知书 | [飞书在线阅读](https://my.feishu.cn/docx/SEvjdw81Dos6ztxHaQ3c0JF5n4f) |
 | [my-books](https://github.com/jiawen-w/my-books) | 个人知识库与短书电子书架 | [在线阅读](https://jiawen-w.github.io/my-books/) |
 | [podcast-daily-to-feishu](https://github.com/jiawen-w/podcast-daily-to-feishu) | 小宇宙 / YouTube 播客每日本地转录、总结并同步飞书 | — |
 | [bili-to-feishu](https://github.com/jiawen-w/bili-to-feishu) | B站 / YouTube / 网页 / GitHub 一键转飞书知识库 | — |
