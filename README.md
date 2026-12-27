@@ -49,8 +49,4 @@
 | [boss-wechat-editor-helper](https://github.com/jiawen-w/boss-wechat-editor-helper) | Boss 直聘内容运营岗位精准筛选与定时投递 Chrome 扩展 | — |
 | [notebook-link-collector](https://github.com/jiawen-w/notebook-link-collector) | 收集与导出 NotebookLM 来源链接及 YouTube 字幕的浏览器扩展 | — |
 | [ai-watermark-remover](https://github.com/jiawen-w/ai-watermark-remover) | 纯浏览器本地运行的 AI 图片批量去水印工具 | [在线使用](https://jiawen-w.github.io/ai-watermark-remover/) |
-| [invoice-merge](https://github.com/jiawen-w/invoice-merge) | 纯前端发票 PDF/图片一键合并排版打印工具 | [在线使用](https://jiawen-w.github.io/invoice-merge/) |
-| [weekly-report-generator](https://github.com/jiawen-w/weekly-report-generator) | 单页周报生成器 | [在线使用](https://jiawen-w.github.io/weekly-report-generator/) |
-| [wechat-viral-scorer](https://github.com/jiawen-w/wechat-viral-scorer) | 公众号标题与正文传播力评分器（单文件 HTML） | [在线使用](https://jiawen-w.github.io/wechat-viral-scorer/) |
-| [hermes-tutorial](https://github.com/jiawen-w/hermes-tutorial) | Hermes 简易教程站点 | [在线阅读](https://jiawen-w.github.io/hermes-tutorial/) |
 | [personal-blog](https://github.com/jiawen-w/personal-blog) | 个人博客与在线简历 | [访问站点](https://jiawen-w.github.io/personal-blog/) |
